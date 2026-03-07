@@ -1,0 +1,10 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Local developer secrets
+secrets/api_key.txt
+
+# Virtual environments
+.venv/
+venv/
